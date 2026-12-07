@@ -1,6 +1,6 @@
-# Lawren & Kam — Our Little Love Story
 
-A small, responsive love-story page for Lawren and Kam.
+move on..
+
 
 ## Add your photos
 
